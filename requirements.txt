@@ -1,0 +1,16 @@
+pandas == 2.2.2
+numpy == 1.23.5
+matplotlib == 3.9.0
+seaborn 
+plotly 
+scikit-learn == 1.5.2
+statsmodels 
+ipykernel 
+ipython_genutils 
+jupyter_contrib_nbextensions 
+ipython 
+ipywidgets
+pyproj
+geopandas
+openpyxl
+scipy==1.10.1

@@ -1,0 +1,1 @@
+{"rule":"ENGLISH_WORD_REPEAT_RULE","sentence":"^\\QSHAP background Background's influence on SHAP values, from \\E(?:Dummy|Ina|Jimmy-)[0-9]+\\Q SHAP values suggest simulating the absence of a feature to compute its importance.\\E$"}
