@@ -137,3 +137,4 @@ dmypy.json
 /outputs
 *.html
 *.csv
+*.zip
